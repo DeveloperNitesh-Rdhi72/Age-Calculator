@@ -38,7 +38,7 @@ https://github.com/user-attachments/assets/c0b4addb-9bc2-4e94-94c7-93bbbe02d877
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/age-calculator.git
+git clone https://github.com/DeveloperNitesh-Rdhi72/age-calculator.git
 ```
 
 2. Navigate into the project folder:
